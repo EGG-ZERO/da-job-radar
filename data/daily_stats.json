@@ -8771,6 +8771,64 @@
     "median_max": 160000
    },
    "updated_at": "2026-12-04T11:09:41+00:00"
+  },
+  "2026-12-05": {
+   "total_data_jobs": 228,
+   "new_today": 55,
+   "failed_sources": [],
+   "by_skill": {
+    "Python": 65,
+    "SQL": 58,
+    "机器学习": 58,
+    "统计学": 27,
+    "AWS": 21,
+    "A/B测试": 21,
+    "Snowflake": 17,
+    "Azure": 17,
+    "dbt": 17,
+    "ETL": 15,
+    "R": 12,
+    "Tableau": 11,
+    "Looker": 10,
+    "pandas": 9,
+    "GCP": 8,
+    "Power BI": 8,
+    "Airflow": 7,
+    "Spark": 7,
+    "Excel": 5,
+    "BigQuery": 5
+   },
+   "by_category": {
+    "其他数据岗": 126,
+    "数据科学/算法": 39,
+    "数据分析/BI": 37,
+    "数据开发/工程": 26
+   },
+   "by_region": {
+    "Germany": 81,
+    "USA": 53,
+    "其他": 38,
+    "全球远程": 35,
+    "欧洲": 7,
+    "UK": 7,
+    "加拿大": 6,
+    "拉美": 1
+   },
+   "by_source": {
+    "remoteok": 7,
+    "remotive": 16,
+    "arbeitnow": 81,
+    "jobicy": 100,
+    "workingnomads": 14,
+    "himalayas": 9,
+    "eleduck": 1
+   },
+   "salary_usd_year": {
+    "n": 2,
+    "median_min": 184400,
+    "median_max": 307400
+   },
+   "updated_at": "2026-12-05T03:43:50+00:00"
   }
  }
 }
